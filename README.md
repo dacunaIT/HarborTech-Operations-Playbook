@@ -14,6 +14,7 @@ This repository contains weekly cloud operations investigation notes, evidence, 
 - [Week 9: VPC Networking and Troubleshooting](week09-vpc-networking.md)
 - [Week 10 - Storage, Backup, and Archiving](week10-storage-archiving.md)
 - [Week 11 – Monitoring and Change Evidence](week11-monitoring-change-evidence.md)
+- [Week 13 – CloudFormation and Infrastructure as Code](./week13-cloudformation-iac.md)
 
 ## Purpose
 
