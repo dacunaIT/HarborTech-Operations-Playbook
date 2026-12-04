@@ -15,6 +15,7 @@ This repository contains weekly cloud operations investigation notes, evidence, 
 - [Week 10 - Storage, Backup, and Archiving](week10-storage-archiving.md)
 - [Week 11 – Monitoring and Change Evidence](week11-monitoring-change-evidence.md)
 - [Week 13 – CloudFormation and Infrastructure as Code](./week13-cloudformation-iac.md)
+- [Week 14 – Final Support Desk Practical: Build It. Break Nothing.](playbook/week14-final-support-desk.md)
 
 ## Purpose
 
